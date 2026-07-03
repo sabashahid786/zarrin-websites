@@ -1,0 +1,135 @@
+
+@font-face {
+    font-family: "Raleway";
+    src: url("./fonts/Raleway-Medium.ttf") ;
+  
+}
+@font-face{
+    font-family: "Raleways";
+    src: url("./fonts/Raleway-Regular.ttf") ;
+}
+@font-face{
+    font-family: "RalewayBold";
+    src: url("./fonts/Raleway-Bold.ttf") ;
+}
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.icon {
+    padding-top: 15px;
+    padding-right: 50px;
+}
+
+.herosection {
+    background-color: #7C4EE4;
+
+}
+.lead{
+    color: white;
+    font-family: Raleway;
+}
+.leadss{
+    color: black;
+    font-family: Raleway;
+}
+
+.herosection h1 {
+    color: white;
+    
+}
+
+.text{
+    font-family: Ralewaybold;
+
+   
+}
+.blogs{
+    color: #7C4EE4 !important;
+}
+
+.para {
+    color: #333333;
+}
+
+.btnprimarys {
+    background-color: white;
+    color: black;
+}
+
+.btnprimaryss{
+    background-color: #7C4EE4 !important;
+    color: white;
+}
+
+.heading{
+    color: white !important;
+}
+.contactus{
+    background-color: #7C4EE4 !important;
+    border-radius: 10px;
+    
+
+}
+.about{
+    color: rgb(21, 21, 21) !important;
+
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.facebook{
+    background-color: #7C4EE4 !important;
+    
+}
+.instagram{
+    background-color: #7C4EE4 !important;
+}
+.linkedin{
+    background-color: #7C4EE4 !important;
+}
+.youtube{
+    background-color: #7C4EE4 !important;
+}
+
+
+/* .fourin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.fourlogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.footer{
+    background-color: #7C4EE4;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+} */
+
+
+/* .navlink{
+    color: #7C4EE4;
+
+}
+.about{
+    color:#333333;
+
+}
+.contact{
+    color:#333333;
+} */
